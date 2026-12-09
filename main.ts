@@ -1,5 +1,6 @@
 // The 72-Hour Zero-Capital $500 Playbook — playbook entry (560 chars, gate 1-1000).
 // Writes the playbook text to /output/entry.txt, UTF-8, no trailing newline.
+// Revised in the submit run: header clarified; entry text unchanged, output byte-identical.
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const line =
