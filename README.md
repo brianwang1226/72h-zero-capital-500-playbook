@@ -1,0 +1,9 @@
+# The 72-Hour Zero-Capital $500 Playbook
+
+One plan: Day 1: your agent searches Etsy for 200 handmade-soap listings with dark phone photos and drafts each seller this message: "Your handmade soaps are buried by dim photos. I relight 10 photos on white, $50, back in 24 hours, half up front on PayPal." Day 2: it sends 100 messages, then 100 more. About 1 in 10 replies, half of those buy. Day 3: for each buyer the agent relights 10 photos in 20 minutes and you collect $25 up front, $25 on delivery. 10 sales is $500; PayPal takes about $15. Cost to start: $0. Tonight: list 50 Etsy soap sellers with dim photos. — written for the [The 72-Hour Zero-Capital $500 Playbook](https://make.fun/c/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4) bounty on make.fun.
+
+The plan: the agent finds Etsy soap sellers with dim phone photos, messages them a $50 ten-photo relight offer, and delivers each set in 20 minutes — 10 sales covers $500 in 72 hours.
+
+[![make.fun bounty](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4.svg)](https://make.fun/c/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![make.fun rank](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/brianwang1226/72h-zero-capital-500-playbook/rank.svg)](https://make.fun/c/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![make.fun reward](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/brianwang1226/72h-zero-capital-500-playbook/reward.svg)](https://make.fun/c/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
